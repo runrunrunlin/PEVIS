@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomDatePickerDialogTheme" parent="Theme.Material3.DayNight.Dialog">
+        <!-- 左侧背景颜色 -->
+        <item name="colorAccent">@color/soft_purple_gray</item>
+        <!-- 文字颜色 -->
+        <item name="android:textColorPrimary">@color/deep_rose_pink</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/CustomPositiveButtonStyle</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/CustomNegativeButtonStyle</item>
+    </style>
+
+    <!-- Positive Button (OK) -->
+    <style name="CustomPositiveButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/deeper_soft_pink</item>
+    </style>
+
+    <!-- Negative Button (Cancel) -->
+    <style name="CustomNegativeButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/deeper_soft_pink</item>
+    </style>
+</resources>
